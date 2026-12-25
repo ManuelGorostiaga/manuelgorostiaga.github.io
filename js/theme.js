@@ -23,8 +23,12 @@ export function initTheme() {
     });
 
     function updateThemeDisplay(theme) {
-        if (!toggle) return;
         const isDark = theme === 'dark';
+        const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+        if (themeColorMeta) {
+            themeColorMeta.setAttribute('content', isDark ? '#24211c' : '#faf7f0');
+        }
+        if (!toggle) return;
         toggle.innerHTML = `
             <span class="theme-label">${isDark ? 'Paper' : 'Inkroom'}</span>
             <span class="theme-icon">${isDark ? '☼' : '☾'}</span>

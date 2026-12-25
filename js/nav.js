@@ -25,12 +25,14 @@ export function initNavigation() {
         });
     });
 
+    let scrollTicking = false;
     window.addEventListener('scroll', () => {
-        if (window.scrollY > 30) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
+        if (scrollTicking) return;
+        scrollTicking = true;
+        requestAnimationFrame(() => {
+            navbar.classList.toggle('scrolled', window.scrollY > 30);
+            scrollTicking = false;
+        });
     }, { passive: true });
 
     initActiveSectionObserver();

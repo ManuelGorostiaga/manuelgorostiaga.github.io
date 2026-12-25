@@ -22,7 +22,7 @@ export const projects = [
         },
         links: [
             {
-                label: 'View on Steam',
+                label: 'Wishlist on Steam',
                 url: 'https://store.steampowered.com/app/3933280/The_Tavern_at_the_End_of_the_Road'
             }
         ],
@@ -55,7 +55,7 @@ export const projects = [
                 url: 'https://monster-journeys.vercel.app/'
             },
             {
-                label: 'GitHub',
+                label: 'View Source',
                 url: 'https://github.com/ManuelGorostiaga/monster-journeys'
             }
         ],
@@ -76,7 +76,7 @@ export const projects = [
                 url: 'https://playground-zero-nu.vercel.app/'
             },
             {
-                label: 'GitHub',
+                label: 'View Source',
                 url: 'https://github.com/ManuelGorostiaga/qud-playground-zero'
             }
         ],
@@ -93,11 +93,11 @@ export const projects = [
         description: "A simulator and audit tool for game developers to preview and test Steam store assets—capsules, hero graphics, trailers, screenshots, BBCode descriptions, and metadata—against Steam's formatting and graphical asset rules.",
         links: [
             {
-                label: 'Open App',
+                label: 'Launch Simulator',
                 url: 'https://steampreview.vercel.app/'
             },
             {
-                label: 'GitHub',
+                label: 'View Source',
                 url: 'https://github.com/ManuelGorostiaga/steampreview'
             }
         ],
@@ -114,7 +114,7 @@ export const projects = [
         description: 'A Unity Editor extension integrating the BlenderKit online PBR materials library. Search and filter materials, unpack .blend datablocks headlessly via Blender into packed MetallicGloss maps, and drag-and-drop onto 3D objects in URP, HDRP, or Built-in.',
         links: [
             {
-                label: 'GitHub',
+                label: 'View Source',
                 url: 'https://github.com/ManuelGorostiaga/BlenderKit-Unity'
             }
         ],
@@ -131,7 +131,7 @@ export const projects = [
         description: "An in-editor Unity browser and importer for Sketchfab's 3D catalog. Filter by license via the Sketchfab Data API v3, preview thumbnails and model stats, download and extract archives, and automatically log Markdown credits to Assets/CREDITS.md.",
         links: [
             {
-                label: 'GitHub',
+                label: 'View Source',
                 url: 'https://github.com/ManuelGorostiaga/unity-sketchfab-importer'
             }
         ],
@@ -148,7 +148,7 @@ export const projects = [
         description: 'Independent game development studio founded to craft evocative worlds, tactical card systems, and distinct narrative-driven experiences.',
         links: [
             {
-                label: 'Visit Studio Website',
+                label: 'Visit Crestfallen',
                 url: 'https://crestfallen.games/'
             }
         ],

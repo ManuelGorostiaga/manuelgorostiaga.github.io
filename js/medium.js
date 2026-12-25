@@ -28,7 +28,7 @@ export async function loadMediumArticles() {
 function renderEmptyNotice(container) {
     container.innerHTML = `
         <div class="essays-empty-card tactile-card">
-            <p>Recent dispatches and critical essays can be accessed directly on <a href="https://medium.com/@gorostiagamanuel" target="_blank" rel="noopener noreferrer" class="inline-link">Medium</a>.</p>
+            <p>Read recent essays and dev logs directly on <a href="https://medium.com/@gorostiagamanuel" target="_blank" rel="noopener noreferrer" class="inline-link">Medium</a>.</p>
         </div>
     `;
 }
@@ -43,7 +43,6 @@ function renderArticleCards(container, articles) {
                 <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="essay-card-inner">
                     <div class="card-taxonomy">
                         <time class="essay-date">${formattedDate}</time>
-                        <span class="card-taxonomy-id">DISPATCH</span>
                     </div>
                     <h3 class="essay-title">${post.title}</h3>
                     ${snippet ? `<p class="essay-snippet">${snippet}</p>` : ''}
@@ -75,6 +74,7 @@ function cleanSnippet(rawHtml) {
     if (!rawHtml) return '';
     const temp = document.createElement('div');
     temp.innerHTML = rawHtml;
+    temp.querySelectorAll('figure, figcaption, img').forEach(el => el.remove());
     const text = temp.textContent || temp.innerText || '';
     const trimmed = text.trim().replace(/\s+/g, ' ').replace(/—/g, ' - ');
     if (trimmed.length > 150) {
